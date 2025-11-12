@@ -1,0 +1,12 @@
+﻿# Python venv & caches
+.venv/
+__pycache__/
+
+# Local data/outputs
+offline_bigdata/output/
+offline_bigdata/raw/
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.swp
